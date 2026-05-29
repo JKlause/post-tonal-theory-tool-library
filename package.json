@@ -1,0 +1,22 @@
+{
+  "name": "music-theory-tools",
+  "version": "0.1.0",
+  "description": "A small TypeScript pitch-class set theory toolkit.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "scripts": {
+    "test": "vitest",
+    "test:run": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc",
+    "demo:analyze": "tsx src/analyze/examples/demoAnalyzeSet.ts",
+    "demo:compare": "tsx src/compare/examples/demoCompareSets.ts"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "tsx": "latest",
+    "typescript": "latest",
+    "vitest": "latest"
+  }
+}
